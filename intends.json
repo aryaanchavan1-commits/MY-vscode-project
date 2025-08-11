@@ -1,0 +1,104 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi there",
+                "How are you",
+                "Is anyone there?",
+                "Hola",
+                "Hello",
+                "Good day",
+                "Hey",
+                "God day",
+                "Namaste",
+                "yo"
+            ],
+            "responses": [
+                "Hello",
+                "Good to see you again",
+                "Hi there, how can I help you?"
+            ],
+            "context_set": [
+                ""
+            ]
+        },
+        {
+            "tag": "social_media",
+            "patterns": [
+                "open facebook",
+                "open instagram",
+                "open whatsapp",
+                "open discord"
+            ],
+            "responses": [
+                "Opening your social media app"
+            ]
+        },
+        {
+            "tag": "schedule",
+            "patterns": [
+                "show university timetable",
+                "show schedule",
+                "what is my schedule",
+                "university timetable"
+            ],
+            "responses": [
+                "Here is your schedule"
+            ]
+        },
+        {
+            "tag": "volume_control",
+            "patterns": [
+                "volume up",
+                "increase volume",
+                "volume down",
+                "decrease volume",
+                "volume mute",
+                "mute volume"
+            ],
+            "responses": [
+                "Volume changed"
+            ]
+        },
+        {
+            "tag": "open_app",
+            "patterns": [
+                "open calculator",
+                "open notepad",
+                "open paint",
+                "open cmd",
+                "open word",
+                "open visual studio code"
+            ],
+            "responses": [
+                "Opening your app"
+            ]
+        },
+        {
+            "tag": "close_app",
+            "patterns": [
+                "close calculator",
+                "close notepad",
+                "close paint",
+                "close cmd",
+                "close word",
+                "close visual studio code"
+            ],
+            "responses": [
+                "Closing your app"
+            ]
+        },
+        {
+            "tag": "exit",
+            "patterns": [
+                "exit",
+                "quit",
+                "close assistant"
+            ],
+            "responses": [
+                "Goodbye!"
+            ]
+        }
+    ]
+}
